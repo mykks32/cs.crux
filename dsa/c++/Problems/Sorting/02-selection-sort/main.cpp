@@ -12,7 +12,7 @@ using namespace std;
 // TODO: write your class / functions here
 
 int main() {
-    // TODO: menu / test cases
+  // TODO: menu / test cases
 
-    return 0;
+  return 0;
 }
