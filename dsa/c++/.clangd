@@ -3,3 +3,8 @@
 # unused includes.
 Diagnostics:
   UnusedIncludes: None
+
+# Don't auto-add #include lines when accepting a completion
+# (it silently added <cstddef> to a queue file).
+Completion:
+  HeaderInsertion: Never
