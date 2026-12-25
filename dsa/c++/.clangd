@@ -1,0 +1,5 @@
+# clangd config for DSA practice files.
+# Starter templates include <iostream> before it's used, so don't flag
+# unused includes.
+Diagnostics:
+  UnusedIncludes: None

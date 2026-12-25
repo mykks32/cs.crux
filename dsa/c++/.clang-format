@@ -1,0 +1,4 @@
+# Formatting style for C++ (used by clangd / clang-format on save).
+# Google C++ Style Guide: https://google.github.io/styleguide/cppguide.html
+BasedOnStyle: Google
+ReflowComments: false   # keep hand-drawn comments / diagrams as written
