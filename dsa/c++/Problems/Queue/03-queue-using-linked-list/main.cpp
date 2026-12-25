@@ -17,7 +17,6 @@
  *   enqueue 10,20,30 -> front_ -> [10] -> [20] -> [30] <- rear_
  *   dequeue          -> front_ -> [20] -> [30] <- rear_   (10 deleted)
  */
-#include <cstddef>
 #include <iostream>
 using namespace std;
 
