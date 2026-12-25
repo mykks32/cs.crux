@@ -41,6 +41,10 @@ pnpm-debug.log*
 
 # Compiled binaries
 a.out
+*.dSYM/
+
+# clangd index
+.cache/
 
 # OS / macOS
 .DS_Store
