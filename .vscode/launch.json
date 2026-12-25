@@ -1,0 +1,15 @@
+{
+  // F5: build the open C++ file, then debug it with CodeLLDB.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C++: debug active file",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${fileDirname}/a.out",
+      "cwd": "${fileDirname}",
+      "terminal": "integrated",
+      "preLaunchTask": "C++: build active file"
+    }
+  ]
+}

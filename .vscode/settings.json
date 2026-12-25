@@ -1,0 +1,6 @@
+{
+  // Use clangd as the C++ formatter (Shift+Option+F).
+  "[cpp]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+  }
+}
